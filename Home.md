@@ -10,7 +10,7 @@ Welcome to the bullcontrol wiki!
 - [Relatório](Padrao_Relatorio)
 
 
-# Programas
+# Lista de Programas
 
 ## A - Geral
 ### Cadastro
