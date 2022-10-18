@@ -8,6 +8,15 @@ Ao iniciar um cadastro, ele é apresentado em modo de pesquisa. Qualquer um dos 
 
 ![image](https://user-images.githubusercontent.com/1282312/196560493-0e19f7b1-8532-4153-90aa-b494c47c69ac.png)
 
+Os filtros informados não são "limpos" ao menos que uma nova instância do programa seja aberta.
+
+Por padrão, os campos de texto, filtram dados que contenham o texto em qualquer posição no campo correspondente. Exemplo: Ao pesquisar por "ABE", são resultados válidos "**ABE**LHA", "C**ABE**CEIRA", "C**ABE**".
+
+Caso haja a necessidade de pesquisa um texo que inicie ou termine especificamente em um texto, é necessário utilizar caracteres especiais. Exemplos:
+- ABE% = Incia em "ABE";
+- %ABE = Termina em "ABE";
+- %ABE% = Possui "ABE" em qualquer posição (padrão).
+
 ## Modo de lista
 
 Ao pressionar o botão "Listar (F6)", serão exibidos todos os registros que correspondam com os critérios filtrados:
@@ -41,3 +50,7 @@ As ações possíveis neste estado são:
 Caso algum outro usuário altere o registro após ele ser visualizado, o salvamento não será possível e ocorrerá um erro de "registro alterado por outro usuário". Neste caso, as alterações devem ser canceladas (para recarregar o registro) e realizadas novamente.
 
 Tanto em modo de visualização, quanto edição, é possível visualizar a data/hora, bem como o usuário que realizou as útimas alterações, pressionando o botão "i", no canto superior direito do programa.
+
+## Novo registro
+
+Para inserir um novo registro basta pressionar o botão "Novo", informar os dados e salvar.
