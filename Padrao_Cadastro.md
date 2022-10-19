@@ -41,6 +41,8 @@ As ações possíveis em modo de visualização são:
 - Editar. Para isto basta alterar qualquer campo. Imediatamente o programa passará para o estado de edição:
 - Excluir, desde que o registro não tenha sido utilizado. Neste caso, o sistema exibirá um erro. 
 
+## Modo de edição
+
 ![image](https://user-images.githubusercontent.com/1282312/196561937-9db2ddc4-27d9-4ffa-b70c-073b2cc1951d.png)
 
 As ações possíveis neste estado são:
