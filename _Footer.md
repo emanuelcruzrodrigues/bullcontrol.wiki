@@ -1,2 +1,1 @@
-- Ir para a [Lista de programas](programas)
-- [Página inicial da wiki](https://github.com/emanuelcruzrodrigues/bullcontrol/wiki)
+| [Página inicial da wiki](https://github.com/emanuelcruzrodrigues/bullcontrol/wiki) | [Lista de programas](programas) |
