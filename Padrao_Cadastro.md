@@ -21,7 +21,8 @@ Caso haja a necessidade de pesquisa um texo que inicie ou termine especificament
 
 Ao pressionar o botão "Listar (F6)", serão exibidos todos os registros que correspondam com os critérios filtrados:
 
-![image](https://user-images.githubusercontent.com/1282312/196560645-9bdf0823-2849-454f-8ead-e61a7b369b75.png)
+![image](https://user-images.githubusercontent.com/1282312/196827298-6f99b4f8-d6ab-45d3-9025-a7669da7efa9.png)
+
 
 A listagem permite:
 - Filtrar / Ordenar os dados a partir dos cabeçalhos das colunas (semelhante ao auto-filtro do Excel);
@@ -53,6 +54,12 @@ Caso algum outro usuário altere o registro após ele ser visualizado, o salvame
 
 Tanto em modo de visualização, quanto edição, é possível visualizar a data/hora, bem como o usuário que realizou as útimas alterações, pressionando o botão "i", no canto superior direito do programa.
 
-## Novo registro
+## Modo de inclusão
 
-Para inserir um novo registro basta pressionar o botão "Novo", informar os dados e salvar.
+Para inserir um novo registro basta pressionar o botão "Novo", para entrar em modo de inserção
+
+![image](https://user-images.githubusercontent.com/1282312/196827442-ff224074-3db4-4936-8f9e-fe552145ac13.png)
+
+Neste modo, o botão cancelar retorna o programa para o modo de pesquisa.
+
+Ao salvar o registro, em caso de sucesso, o programa passa para o modo de visualização, exibindo o registro salvo.
