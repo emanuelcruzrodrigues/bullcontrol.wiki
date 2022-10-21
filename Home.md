@@ -16,8 +16,8 @@ A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](program
 
 # Usabilidade
 
-- [Atividades do usuário](Gerenciamento_de_atividades_do_usuario)
 - [Área de trabalho](Desktop)
+- [Atividades do usuário](Gerenciamento_de_atividades_do_usuario)
 - [Menu do sistema](Menu)
 
 # Release notes
