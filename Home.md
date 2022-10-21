@@ -14,9 +14,9 @@
 
 A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](programas)
 
-# Rotinas do sistema
+# Usabilidade
 
-[Gerenciamento de atividades do usuário](Gerenciamento_de_atividades_do_usuario)
+- [Gerenciamento de atividades do usuário](Gerenciamento_de_atividades_do_usuario)
 
 # Release notes
 
