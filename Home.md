@@ -16,12 +16,12 @@ A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](program
 
 # Usabilidade
 
-- [Gerenciamento de atividades do usuário](Gerenciamento_de_atividades_do_usuario)
+- [Atividades do usuário](Gerenciamento_de_atividades_do_usuario)
 - [Menu do sistema](Menu_do_sistema)
 - [Programas favoritos](Programas_favoritos)
 
 # Release notes
 
-A lista das últimas alterações do sistema podem ser visualizadas [aqui](release_notes)
+A lista das últimas alterações do sistema pode ser visualizada [aqui](release_notes)
 
 
