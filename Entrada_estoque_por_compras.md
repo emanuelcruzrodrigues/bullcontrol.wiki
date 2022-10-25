@@ -13,3 +13,7 @@
 |09 |Logística |[I10 - Apontamento de funcionário](I10)|Logística realiza o apontamento relativo ao recebimento dos materiais agendados|
 |10 |Compras |[G15 - Efetivação de agendamento de materiais](G15)|Após o recebimento dos materiais, o agendamento deve ser efetivado para que deixe de ser exibido no programa [I10](I10) como agendamento pendente de recebimento|
 |11 |Estoque |[B11 - Recebimento de materiais](B11)|A entrada no estoque acontece quando o material é recebido pelo programa B11. Dependendo do material, pode ser possível importar os dados de outros programas, como no caso de [tambores](B190) e [bobinas](B192)|
+
+![image](https://user-images.githubusercontent.com/1282312/197876478-f7473549-2a04-4b04-82f3-f17c29acc850.png)
+
+
