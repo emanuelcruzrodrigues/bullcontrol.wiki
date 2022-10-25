@@ -96,7 +96,7 @@
 - [D11 - Manifestação de clientes](D11)
 - [D12 - Solicitação de amostra](D12)
 
-## Qualidade
+## E - Qualidade
 ### Cadastro
 - [E01 - Registro da qualidade (RQ)](E01)
 - [E010 - Indexação arquivo](E010)
@@ -147,7 +147,7 @@
 - [F35 - Plano de manutenção preventiva](F35)
 - [F36 - Pontos de verificação de manutenção preventiva](F36)
 
-G - Compras
+## G - Compras
 ### Cadastro
 - [G01 - Requisição de compra de materiais](G01)
 - [G02 - Alteração de requisição de compra de materiais](G02)
@@ -157,7 +157,7 @@ G - Compras
 ### Relatório
 - [G31 - Requisição de compra de materiais (relatório)](G31)
 
-- H - Recursos humanos
+## H - Recursos humanos
 ### Cadastro
 - [H01 - Funcionário](H01)
 - [H010 - Treinamento](H010)
