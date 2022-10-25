@@ -8,7 +8,7 @@
 |04 |Compras |[G11 - Aprovação da compra de materiais](G11)|As requisições de compras são aprovadas, passando para o status "aguardando emissão de OC".|
 |05 |Compras |[G31 - Requisição de compra de materiais (relatório)](G31) / Siger|A partir do relatório [G31](G31), é realizada a emissão das ordens de compra no Siger.|
 |06 |Compras |Integração|Periodicamente, é gerado um arquivo excel contendo as ordens de compra em aberto no Siger. Este arquivo é integrado pelo Bullcontrol, atualizando os dados das requisições de compras de materiais.|
-|07 |Compras |[G13 - Agendamento de recebimento de materiais](G13)|Havendo a necessidade de uma logística mais complexa no recebimento, pode ser necessário agendar o recebimento do material, de forma que o recebimento não conflite com o despacho de alguma programação|
+|07 |Compras |[G13 - Agendamento de recebimento de materiais](G13)|Caso seja necessária uma logística mais complexa no recebimento, pode ser necessário agendar o recebimento do material, de forma que o recebimento não conflite com o despacho de alguma programação|
 |08 |Compras |[C310 - Relatório de despachos programações e recebimentos de materiais](C310) / [G14 - Contato recebimento de materiais](G14)|Guiando-se pelo relatório [C310](C310), é acordada uma data para o recebimento das mercadorias. O contato é registrado no programa [G14](G14)|
 |09 |Logística |[I10 - Apontamento de funcionário](I10)|Logística realiza o apontamento relativo ao recebimento dos materiais agendados|
 |10 |Compras |[G15 - Efetivação de recebimento de materiais](G15)|Após o recebimento dos materiais, o agendamento deve ser efetivado para que deixe de ser exibido no programa [I10](I10) como agendamento pendente de recebimento|
