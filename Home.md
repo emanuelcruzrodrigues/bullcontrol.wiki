@@ -14,6 +14,10 @@
 
 A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](programas)
 
+# Fluxos
+
+- [Entrada de produtos no estoque por compras](Entrada_estoque_por_compras)
+
 # Usabilidade
 
 - [Área de trabalho](Desktop)
