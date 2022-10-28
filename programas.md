@@ -77,7 +77,7 @@
 ### Consulta
 - [C21 - Gerenciamento das operações da produção](C21)
 - [C22 - Estatísticas de metas de operações de produção](C22)
-- [C23 - Contatos despachos de programação pendentes](C23)
+- [C23 - Contatos planejamento de logística pendentes](C23)
 - [C297 - Consulta programação de blocos](C297)
 - [C298 - Conferência Despacho x Faturamento](C298)
 - [C299 - Histórico injeção de micropainéis](C299)
