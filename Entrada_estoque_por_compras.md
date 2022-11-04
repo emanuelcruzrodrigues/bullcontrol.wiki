@@ -11,7 +11,7 @@
 |07 |Compras |[G13 - Agendamento de recebimento de materiais](G13)|Caso seja necessária uma logística mais complexa no recebimento, pode ser necessário agendar o recebimento do material, de forma que o recebimento não conflite com o despacho de alguma programação|
 |08 |Compras |[C310 - Relatório de planejamento logístico](C310) / [G14 - Contato recebimento de materiais](G14)|Guiando-se pelo relatório [C310](C310), é acordada uma data para o recebimento das mercadorias. O contato é registrado no programa [G14](G14)|
 |09 |Logística |[I10 - Apontamento de funcionário](I10)|Logística realiza o apontamento relativo ao recebimento dos materiais agendados para o dia|
-|10 |Compras |Integração|Quando não há mais nenhum item de requisição aguardando o recebimentom, o agendamento é efetivado automaticamente|
+|10 |Compras |Integração|Quando não há mais nenhum item de requisição aguardando o recebimento, o agendamento é efetivado automaticamente|
 |11 |Estoque |[B11 - Recebimento de materiais](B11)|A entrada no estoque acontece quando o material é recebido pelo programa B11. Dependendo do material, pode ser possível importar os dados de outros programas, como no caso de [tambores](B190) e [bobinas](B192)|
 
 ## Diagrama do fluxo
