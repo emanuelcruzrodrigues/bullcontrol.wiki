@@ -83,7 +83,7 @@
 - [C299 - Histórico injeção de micropainéis](C299)
 ### Relatório
 - [C31 - Comparação entre consumo previsto e consumo realizado](C31)
-- [C310 - Relatório de despachos de programações](C310)
+- [C310 - Relatório de planejamento logístico](C310)
 - [C32 - Previsão de consumo das programações](C32)
 - [C34 - Posição de documentos e registros de produção](C34)
 - [C390 - Listagem de blocos](C390)
@@ -154,6 +154,8 @@
 ### Movimento
 - [G11 - Aprovação de compra de material](G11)
 - [G12 - Cancelamento da aprovação da compra de material](G12)
+- [G13 - Agendamento recebimento de compras](G13)
+- [G14 - Contato recebimento de compras](G14)
 ### Relatório
 - [G31 - Requisição de compra de materiais (relatório)](G31)
 
@@ -184,7 +186,7 @@
 - [I114 - Apontamento produção](I114)
 - [I115 - Apontamento em avaliação de treinamento](I115)
 - [I116 - Apontamento geral](I116)
-- [I117 - Apontamento despacho programação](I117)
+- [I117 - Apontamento em logśitica](I117)
 - [I118 - Apontamento atividade de P&D](I118)
 - [I119 - Apontamento Máquina](I119)
 - [I130 - Apontamento de quantidade produzida](I130)
