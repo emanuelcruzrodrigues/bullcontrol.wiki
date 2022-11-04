@@ -16,6 +16,6 @@
 
 ## Diagrama do fluxo
 
-![image](https://user-images.githubusercontent.com/1282312/197876478-f7473549-2a04-4b04-82f3-f17c29acc850.png)
+![fluxo_entrada_materiais_por_compras drawio](https://user-images.githubusercontent.com/1282312/199978141-a5c7481c-82fb-407d-bd0a-8b66a9c6e670.png)
 
 
