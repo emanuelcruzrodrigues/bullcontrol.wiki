@@ -4,7 +4,7 @@
 
 ### Requisição
 
-Endereço: **http://<server>:<port>/bullcontrol/api/cadastro/v1/empresa/<id>**
+Endereço: **http://[server]:[port]/bullcontrol/api/cadastro/v1/empresa/[id]**
 
 Exemplo: **http://localhost:18081/bullcontrol/api/cadastro/v1/empresa/1**
 
