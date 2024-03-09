@@ -4,7 +4,7 @@
 
 ### Requisição
 
-Endereço: **http://<server>:<port>/bullcontrol/api/cadastro/v1/ped/<tipo>_<ano>.<numero>**
+Endereço: **http://[server]:[port]/bullcontrol/api/cadastro/v1/ped/[tipo]_[ano].[numero]**
 
 Exemplo: **http://localhost:18081/bullcontrol/api/cadastro/v1/ped/T_2023.020**
 
