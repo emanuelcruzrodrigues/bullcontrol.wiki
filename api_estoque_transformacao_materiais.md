@@ -47,7 +47,7 @@ Metodo: **POST**
 }
 ```
 
-As regras de obrigatoriedade e comportamentos são as mesmas do programa [B14](B14 - Transformação de Materiais).
+As regras de obrigatoriedade e comportamentos são as mesmas do programa [B14 - Transformação de Materiais](B14).
 
 
 ### Respostas
