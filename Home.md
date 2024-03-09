@@ -24,6 +24,10 @@ A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](program
 - [Atividades do usuário](Gerenciamento_de_atividades_do_usuario)
 - [Menu do sistema](Menu)
 
+# APIs
+
+A lista de todas as APIs do Bullcontrol pode ser visualizada [aqui](api)
+
 # Release notes
 
 A lista das últimas alterações do sistema pode ser visualizada [aqui](release_notes)
