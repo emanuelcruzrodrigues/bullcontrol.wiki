@@ -77,6 +77,8 @@ As regras de obrigatoriedade e comportamentos são as mesmas do programa [B14 - 
 
 #### Status: 500 Internal Server Error
 
+Ocorre quando o servidor do Bullcontrol considera a requisição inválida.
+
 ```json
 {
     "message": "O campo \"Empresa\" deve estar preenchido com um valor válido\nTransformação de materiais deve possuir ao menos um(a) Origem\nTransformação de materiais deve possuir ao menos um(a) Destino"
