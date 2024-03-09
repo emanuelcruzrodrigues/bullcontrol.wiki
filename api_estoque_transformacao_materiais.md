@@ -84,3 +84,56 @@ Ocorre quando o servidor do Bullcontrol considera a requisição inválida.
     "message": "O campo \"Empresa\" deve estar preenchido com um valor válido\nTransformação de materiais deve possuir ao menos um(a) Origem\nTransformação de materiais deve possuir ao menos um(a) Destino"
 }
 ```
+
+## Excluir
+
+### Requisição
+
+Endereço: **http://[server]:[port]/bullcontrol/api/estoque/v1/transformacao-materiais**
+
+Exemplo: **http://localhost:18081/bullcontrol/api/estoque/v1/transformacao-materiais**
+
+Metodo: **DELETE**
+
+### Respostas
+
+#### Status: 200 OK
+
+```json
+{
+    "id": 54101,
+    "situacao": "CANCELADO",
+    "empresa": {
+        "id": 1,
+        "razaoSocial": "BULLTRADE INDUSTRIAL LTDA."
+    },
+    "programacao": {
+        "id": 28359,
+        "nome": "ACOUSTIC CONTROL 231004",
+        "dtAbertura": "2023-10-04",
+        "situacao": "ATIVO"
+    },
+    "ped": {
+        "numero": "T 2023/020",
+        "titulo": "BLOCOS - PNC 895 - MATERIAIS ANASTACIO COD. 1672 COM MAIS EXPANSÃO"
+    }
+}
+```
+
+#### Status: 400 Bad Request
+
+```json
+{
+    "message": "Transformacao de materiais nao localizada com o id: 541012"
+}
+```
+
+#### Status: 500 Internal Server Error
+
+Ocorre quando o servidor do Bullcontrol considera a requisição inválida.
+
+```json
+{
+    "message": "Transformação de materiais já está cancelado(a)"
+}
+```
