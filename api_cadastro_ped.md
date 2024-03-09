@@ -8,7 +8,7 @@ Endereço: **http://<server>:<port>/bullcontrol/api/cadastro/v1/ped/<tipo>_<ano>
 
 Exemplo: **http://localhost:18081/bullcontrol/api/cadastro/v1/ped/T_2023.020**
 
-Metodo: GET
+Metodo: **GET**
 
 ### Respostas
 
