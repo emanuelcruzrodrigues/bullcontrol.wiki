@@ -89,9 +89,9 @@ Ocorre quando o servidor do Bullcontrol considera a requisição inválida.
 
 ### Requisição
 
-Endereço: **http://[server]:[port]/bullcontrol/api/estoque/v1/transformacao-materiais**
+Endereço: **http://[server]:[port]/bullcontrol/api/estoque/v1/transformacao-materiais/[id]**
 
-Exemplo: **http://localhost:18081/bullcontrol/api/estoque/v1/transformacao-materiais**
+Exemplo: **http://localhost:18081/bullcontrol/api/estoque/v1/transformacao-materiais/54101**
 
 Metodo: **DELETE**
 
