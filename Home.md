@@ -26,6 +26,8 @@ A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](program
 
 # APIs
 
+O cliente do Bullcontrol se comunica com o servidor através do protocolo Hessian, o que pode não ser amigável para a integração com outros sistemas. Para contornar isto, o Bullcontrol conta com um serviço externo que disponibiliza algumas APIs REST, intermediando as chamadas de forma simplificada.
+
 A lista de todas as APIs do Bullcontrol pode ser visualizada [aqui](api)
 
 # Release notes
