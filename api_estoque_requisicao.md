@@ -10,51 +10,117 @@ Exemplo: **http://localhost:18081/bullcontrol/api/estoque/v1/requisicao**
 
 Metodo: **POST**
 
+#### Exemplo requisição de entrada
+
 ```json
 {
-    "idEmpresa": 1
-    ,"cdProduto": "1287"
-    ,"nrPed": "T 2023/020"
-    ,"idProgramacao": 28359
-    ,"lote": {
+    "idEmpresa": 1,
+    "cdProduto": "1287",
+    "nrPed": "T 2023/020",
+    "idProgramacao": 28359,
+    "lote": {
         "numero": "7561S",
         "observacoes": "teste 2112"
-    }
-
-    /** ENTRADA */
-    ,"tipo": "E"
-    ,"cdOperacaoEstoqueEntrada": "EG"
-    ,"cdLocalizacaoEstoqueEntrada": "2"
-    ,"quantidadeA": 1.0
-    ,"quantidadeB": 2.0
-    /**/
-
-    /** SAIDA 
-    ,"tipo": "S"
-    ,"cdOperacaoEstoqueEntrada": "SP"
-    ,"cdLocalizacaoEstoqueEntrada": "2"
-    ,"quantidadeA": 1.0
-    ,"quantidadeB": 2.0
-    /**/
-
-    /** REGULARIZACAO SAIDA */
-    ,"cdOperacaoEstoqueRegularizacaoSaida": "SAQ"
-    ,"cdLocalizacaoEstoqueRegularizacaoSaida": "2"
-    ,"quantidadeRegularizacaoA": 1.5
-    ,"quantidadeRegularizacaoB": 2.5
-    /**/
-
-    /** REGULARIZACAO ENTRADA 
-    ,"cdOperacaoEstoqueRegularizacaoEntrada": "EG"
-    ,"cdLocalizacaoEstoqueRegularizacaoEntrada": "2"
-    ,"quantidadeRegularizacaoA": 1.5
-    ,"quantidadeRegularizacaoB": 2.5
-    /**/
-
+    },
+    "tipo": "E",
+    "cdOperacaoEstoqueEntrada": "EG",
+    "cdLocalizacaoEstoqueEntrada": "2",
+    "quantidadeA": 1.0,
+    "quantidadeB": 2.0
 }
 ```
 
-As regras de obrigatoriedade e comportamentos são as mesmas do programa [B14 - Transformação de Materiais](B14).
+#### Exemplo requisição de saída
+
+```json
+{
+    "idEmpresa": 1,
+    "cdProduto": "1287",
+    "nrPed": "T 2023/020",
+    "idProgramacao": 28359,
+    "lote": {
+        "numero": "7561S",
+        "observacoes": "teste 2112"
+    },
+    "tipo": "S",
+    "cdOperacaoEstoqueSaida": "SP",
+    "cdLocalizacaoEstoqueSaida": "2",
+    "quantidadeA": 1.0,
+    "quantidadeB": 2.0
+}
+```
+
+#### Exemplo requisição de transferência
+
+```json
+{
+    "idEmpresa": 1,
+    "cdProduto": "1287",
+    "nrPed": "T 2023/020",
+    "idProgramacao": 28359,
+    "lote": {
+        "numero": "7561S",
+        "observacoes": "teste 2112"
+    },
+    "tipo": "T",
+    "cdOperacaoEstoqueEntrada": "EG",
+    "cdLocalizacaoEstoqueEntrada": "2",
+    "cdOperacaoEstoqueSaida": "SP",
+    "cdLocalizacaoEstoqueSaida": "2",
+    "quantidadeA": 1.0,
+    "quantidadeB": 2.0
+}
+```
+
+#### Exemplo requisição com regularização de entrada
+
+```json
+{
+    "idEmpresa": 1,
+    "cdProduto": "1287",
+    "nrPed": "T 2023/020",
+    "idProgramacao": 28359,
+    "lote": {
+        "numero": "7561S",
+        "observacoes": "teste 2112"
+    },
+    "tipo": "S",
+    "cdOperacaoEstoqueSaida": "SP",
+    "cdLocalizacaoEstoqueSaida": "2",
+    "quantidadeA": 1.0,
+    "quantidadeB": 2.0,
+    "cdOperacaoEstoqueRegularizacaoEntrada": "EG",
+    "cdLocalizacaoEstoqueRegularizacaoEntrada": "2",
+    "quantidadeRegularizacaoA": 1.0,
+    "quantidadeRegularizacaoB": 2.0
+}
+```
+
+#### Exemplo requisição com regularização de saída
+
+```json
+{
+    "idEmpresa": 1,
+    "cdProduto": "1287",
+    "nrPed": "T 2023/020",
+    "idProgramacao": 28359,
+    "lote": {
+        "numero": "7561S",
+        "observacoes": "teste 2112"
+    },
+    "tipo": "E",
+    "cdOperacaoEstoqueEntrada": "EG",
+    "cdLocalizacaoEstoqueEntrada": "2",
+    "quantidadeA": 1.0,
+    "quantidadeB": 2.0,
+    "cdOperacaoEstoqueRegularizacaoSaida": "SP",
+    "cdLocalizacaoEstoqueRegularizacaoSaida": "2",
+    "quantidadeRegularizacaoA": 1.0,
+    "quantidadeRegularizacaoB": 2.0
+}
+```
+
+As regras de obrigatoriedade e comportamentos são as mesmas do programa [B12 - Requisição de estoque](B12).
 
 ### Respostas
 
