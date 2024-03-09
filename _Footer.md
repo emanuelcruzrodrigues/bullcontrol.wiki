@@ -1,1 +1,1 @@
-| [Página inicial da wiki](https://github.com/emanuelcruzrodrigues/bullcontrol/wiki) | [Lista de programas](programas) | [Release notes](release_notes) |
+| [Página inicial da wiki](https://github.com/emanuelcruzrodrigues/bullcontrol/wiki) | [Lista de programas](programas) | [APIs REST](api) | [Release notes](release_notes) |
