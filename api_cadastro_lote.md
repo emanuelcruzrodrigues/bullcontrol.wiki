@@ -6,7 +6,7 @@
 
 Endereço: **http://[server]:[port]/bullcontrol/api/cadastro/v1/lote/[numero]**
 
-Exemplo: **http://localhost:18081/bullcontrol/api/cadastro/v1/lote/100 D**
+Exemplo: **[http://localhost:18081/bullcontrol/api/cadastro/v1/lote/100 D](http://localhost:18081/bullcontrol/api/cadastro/v1/lote/100%20D)**
 
 Metodo: **GET**
 
