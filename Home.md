@@ -10,9 +10,9 @@
 - [Relatório](Padrao_Relatorio)
 - [Parâmetros](Padrao_Parametro)
 
-# Lista de Programas
+# Programas
 
-A lista de todos os programas do Bullcontrol pode ser visualizada [aqui](programas)
+A documentação específica para cada programa do Bullcontrol pode ser visualizada [aqui](programas)
 
 # Fluxos
 
