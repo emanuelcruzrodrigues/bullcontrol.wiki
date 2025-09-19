@@ -26,7 +26,8 @@ Metodo: **POST**
     "cdOperacaoEstoqueEntrada": "EG",
     "cdLocalizacaoEstoqueEntrada": "2",
     "quantidadeA": 1.0,
-    "quantidadeB": 2.0
+    "quantidadeB": 2.0,
+    "observacoes": "teste"
 }
 ```
 
@@ -46,7 +47,8 @@ Metodo: **POST**
     "cdOperacaoEstoqueSaida": "SP",
     "cdLocalizacaoEstoqueSaida": "2",
     "quantidadeA": 1.0,
-    "quantidadeB": 2.0
+    "quantidadeB": 2.0,
+    "observacoes": "teste"
 }
 ```
 
@@ -68,7 +70,8 @@ Metodo: **POST**
     "cdOperacaoEstoqueSaida": "SP",
     "cdLocalizacaoEstoqueSaida": "2",
     "quantidadeA": 1.0,
-    "quantidadeB": 2.0
+    "quantidadeB": 2.0,
+    "observacoes": "teste"
 }
 ```
 
@@ -92,7 +95,8 @@ Metodo: **POST**
     "cdOperacaoEstoqueRegularizacaoEntrada": "EG",
     "cdLocalizacaoEstoqueRegularizacaoEntrada": "2",
     "quantidadeRegularizacaoA": 1.0,
-    "quantidadeRegularizacaoB": 2.0
+    "quantidadeRegularizacaoB": 2.0,
+    "observacoes": "teste"
 }
 ```
 
@@ -116,7 +120,8 @@ Metodo: **POST**
     "cdOperacaoEstoqueRegularizacaoSaida": "SP",
     "cdLocalizacaoEstoqueRegularizacaoSaida": "2",
     "quantidadeRegularizacaoA": 1.0,
-    "quantidadeRegularizacaoB": 2.0
+    "quantidadeRegularizacaoB": 2.0,
+    "observacoes": "teste"
 }
 ```
 
